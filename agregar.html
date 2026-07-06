@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agregar Contacto</title>
+<link rel="stylesheet" href="agregar.css">
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h2>Nuevo Contacto</h2>
+
+<label>Nombre Completo</label>
+<input type="text" id="nombre">
+
+<label>Rut</label>
+<input type="text" id="rut">
+
+<label>Banco</label>
+<input type="text" id="banco">
+
+<label>Número de Cuenta</label>
+<input type="number" id="cuenta">
+
+<label>Correo Electronico</label>
+<input type="email" id="correo">
+
+<button id="guardar">Agregar Contacto</button>
+
+</div>
+<div>
+    <button id="cancelar" onclick="location.href='agenda.html'">Cancelar</button>
+</div>
+<div>
+<button id="menu" class="boton-rosa" onclick="location.href='menu.html'">Volver al Menú</button>
+</div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="agregar.js"></script>
+
+</body>
+</html>

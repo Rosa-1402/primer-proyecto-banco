@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cartola</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+      <style>
+        body {
+            background-color: #f8f9fa;
+            background:linear-gradient(135deg,#62cbab,#0f766e,#14b8a6);
+            min-height:100vh;
+        }
+        .tarjeta-info {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+        .table {
+            background-color: #ffffff;
+        } 
+        </style>
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-5">
+
+    <h2 class="mb-4">Cartola de Movimientos</h2>
+    
+
+    <table class="table table-striped table-bordered">
+
+        <thead class="table-dark">
+            <tr>
+                <th>Fecha</th>
+                <th>Tipo</th>
+                <th>Destinatario</th>
+                <th>Banco</th>
+                <th>Cuenta</th>
+                <th>Monto</th>
+            </tr>
+        </thead>
+
+        <tbody id="tablaCartola">
+
+        </tbody>
+
+    </table>
+
+    <button class="btn btn-primary" onclick="location.href='menu.html'">
+        Volver al menú
+    </button>
+
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="cartola.js"></script>
+
+</body>
+</html>

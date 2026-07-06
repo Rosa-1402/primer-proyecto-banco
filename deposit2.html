@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Transferencia</title>
+<link rel="stylesheet" href="deposit2.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Transferencia</h2>
+
+<label>Nombre</label>
+<input id="nombre" readonly>
+
+<label>Rut</label>
+<input id="rut" readonly>
+
+<label>Banco</label>
+<input id="banco" readonly>
+
+<label>Cuenta Destino</label>
+<input id="cuentaDestino" readonly>
+
+<label>Cuenta Origen</label>
+
+<select id="cuentaOrigen">
+    <option value="Ahorro">Ahorro</option>
+    <option value="Débito">Débito</option>
+</select>
+
+<label>Monto</label>
+<input type="number" id="monto">
+
+<label>Clave</label>
+<input type="password" id="clave">
+
+<div class="botones">
+    <button id="transferir">Transferir</button>
+    <button id="cancelar">Cancelar</button>
+</div>
+
+</div>
+
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="deposit2.js"></script>
+
+</body>
+
+</html>

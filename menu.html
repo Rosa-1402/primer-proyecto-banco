@@ -1,0 +1,85 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wallet - app banco</title>
+
+    <link rel="stylesheet" href="menu.css">
+</head>
+
+<body>
+
+<header>
+    <h2>¡Qué bueno que estás aquí!</h2>
+    <h3>¿Qué quieres hacer hoy?</h3>
+
+</header>
+ 
+    <section class="imagenes">
+        <h3> Tus Tarjetas</h3>
+
+        <div class="slider">
+
+            <img src="https://cdn.pixabay.com/photo/2016/05/03/12/19/credit-card-1369111_1280.png" width="200" height="auto" margin-right="30px" class="img-tarjeta" alt="Tarjeta">
+            
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKXntum-QZbkp1N3Y-gEL1mDTSj3Eth7jJeg00lQ5C3Q&s=10" width="200" height="auto" class="img-tarjeta" alt="Tarjeta">
+
+        </div>
+
+    </section>
+
+    <div class="contenedor">
+
+    <label><strong>Seleccione la cuenta</strong></label>
+
+    <select id="tipoCuenta">
+        <option value="debito">Cuenta Débito</option>
+        <option value="premium">Cuenta Ahorro Premium</option>
+    </select>
+
+    <br><br>
+
+    
+    <div class="saldo">
+
+        <h3>Saldo Disponible</h3>
+
+        <h1 id="saldo">$0</h1>
+
+    </div>
+
+    <br>
+
+    <div class="botones">
+
+        <button type="button" id="enviar" class="boton-rosa">
+            Envío
+        </button>
+
+        <button type="button" id="cartola" class="boton-rosa">
+            Cartola
+        </button>
+
+        <button type="button" id="deposito" class="boton-rosa">
+            Depósito
+        </button>
+
+    </div>
+
+   </div>
+
+     <div id="loader" class="loader">
+     <div class="loader-contenido">
+        <h2 id="tituloLoader">Espere un momento</h2>
+        <p id="textoLoader">Redirigiendo...</p>
+      </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="menu.js"></script>
+
+<h4>¿Tienes algún problema? Contáctanos 24 hrs: 800 200 8000</h4>
+
+</body>
+</html>

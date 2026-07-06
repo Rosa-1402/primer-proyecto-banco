@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Transferir entre cuentas</title>
+
+<link rel="stylesheet" href="deposit.css">
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <h2>Transferir entre mis cuentas</h2>
+
+  
+    <div class="tarjeta-info">
+        <h3>Saldo total</h3>
+        <p id="saldoTotal">$0</p>
+    </div>
+
+    
+    <label>Cuenta origen</label>
+    <select id="origen"></select>
+
+    
+    <label>Cuenta destino</label>
+    <select id="destino"></select>
+
+    
+    <label>Monto a transferir</label>
+    <input type="number" id="monto" placeholder="Ingrese monto">
+
+
+    <p id="mensaje"></p>
+
+   
+    <div class="resumen">
+
+        <div class="cuenta">
+            <span class="nombre">Débito</span>
+            <span class="saldo" id="saldoDebito">$0</span>
+        </div>
+
+        <div class="cuenta">
+            <span class="nombre">Premium</span>
+            <span class="saldo" id="saldoPremium">$0</span>
+        </div>
+
+    </div>
+<div class="botones">
+    <button id="btnTransferir">Transferir</button>
+    <button id="cancelar" onclick="location.href='menu.html'">Cancelar</button>
+</div>
+
+</div>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="deposit.js"></script>
+
+</body>
+</html>
